@@ -1,12 +1,13 @@
 # Vân Du Tiên Lộ (TuTien2D)
 
-Game nhập vai tu tiên 2D chơi ngay trên trình duyệt, bản 1.2.1.
+Game nhập vai tu tiên 2D chơi ngay trên trình duyệt, bản 1.3.0.
 
 **Chơi: https://darkinmyheart.github.io/VanDu2d/**
 
 - Chơi trên máy tính là hợp nhất. Trên điện thoại hãy xoay ngang, chạm để đi và đánh.
 - Bản này chơi một mình, không có máy chủ. Chợ, bang hội, tổ đội và tu sĩ khác đều do máy điều khiển.
 - Nhân vật lưu trong trình duyệt của bạn. Xóa dữ liệu trình duyệt là mất, nên thỉnh thoảng hãy xuất tệp lưu trong Cài đặt.
+- Sáu thành có phường thị riêng: đặt lệnh mua, lệnh bán, chở hàng từ nơi rẻ sang nơi đắt.
 - Bấm F3 để xem FPS.
 
 ## Bản quyền
