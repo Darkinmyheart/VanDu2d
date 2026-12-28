@@ -1,6 +1,6 @@
 # Vân Du Tiên Lộ (TuTien2D)
 
-Game nhập vai tu tiên 2D chơi ngay trên trình duyệt, bản 1.3.1.
+Game nhập vai tu tiên 2D chơi ngay trên trình duyệt, bản 1.4.0.
 
 **Chơi: https://darkinmyheart.github.io/VanDu2d/**
 
