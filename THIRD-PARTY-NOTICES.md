@@ -1,6 +1,6 @@
 # Thành phần của bên thứ ba
 
-Trò chơi dùng Phaser 3 (https://phaser.io) để hiển thị. Phaser theo giấy phép MIT dưới đây, không thuộc bản quyền của TuTien2D.
+Trò chơi dùng Phaser 3 (https://phaser.io) để hiển thị. Phaser theo giấy phép MIT dưới đây, không thuộc bản quyền của Vân Du Tiên Lộ.
 
 ## Phaser
 
